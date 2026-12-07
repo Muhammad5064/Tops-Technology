@@ -1,0 +1,41 @@
+Ans : 1
+
+Developer: Build a weekly lunch menu page that displays each tiffin's dishes, price, and portion size.
+Developer: Configure booking so customers can reserve a breakfast or dinner tiffin for a chosen delivery slot.
+Tester: Validate that customers cannot book a sold-out thali after the daily order limit is reached.
+Tester: Simulate late-delivery cases to check that customers receive the correct order-status notification.
+Designer: Sketch a mobile menu card showing the tiffin photo, dish list, price, and allergen notes.
+Designer: Map the checkout screens so customers can select a delivery address and preferred time slot.
+Data analyst: Calculate which Sunday special meals receive the most bookings from weekly order records.
+Data analyst: Detect delivery areas where customers frequently cancel tiffin orders.
+AI engineer: Train a meal-recommendation model using customers' saved food preferences and past tiffin orders.
+AI engineer: Integrate a chatbot that answers questions about ingredients, menu changes, and delivery timings.
+
+
+Ans : 2
+
+Emerging jobs
+Agentic AI Developer — builds AI agents that can complete multi-step business workflows.
+Generative AI Engineer — develops applications powered by large language models.
+AI/ML Engineer — creates and deploys machine-learning systems.
+Cloud and Platform Engineer — builds and maintains scalable cloud infrastructure.
+Cybersecurity Engineer — protects applications, networks, and data from digital attacks.
+
+
+Ans : 3
+
+Cybersecurity Engineer: Audit the tiffin app's login and payment flows, then fix security weaknesses before launch.
+
+Factor                  | Zoho (product company)             | TCS (service company)                | Your tiffin app
+------------------------|------------------------------------|--------------------------------------|-----------------------------------------------
+Who pays them           | Customers and businesses buy Zoho products. | Client organisations pay for IT services. | Customers pay for booked tiffins and delivery.
+What they sell or deliver | Ready-to-use business software and online tools. | Technology solutions and services for clients. | Fresh meals, menu choices, and scheduled tiffin delivery.
+A typical work item     | Add an invoicing feature to a business app. | Build and test a client-specific banking module. | Update the Sunday special menu and its booking slots.
+
+
+Ans : 4
+
+Team tools
+GitHub: Commit and push the Sunday special menu code to the team's shared repository.
+Slack: Announce the Sunday special menu launch details in the project channel.
+Jira: Assign and track the Sunday special menu development ticket through completion.

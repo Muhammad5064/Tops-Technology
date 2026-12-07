@@ -1,0 +1,251 @@
+# SESSION 5: GIT & VERSION CONTROL
+
+Project Name: TiffinTrail – Tiffin Booking App
+
+==================================================
+
+## QUESTION 1:
+Create a folder named 'tiffin_planning' holding your five files from Sessions 1 to 4 plus a 'README.md' with your app name, then run git init and make five separate commits, each adding or changing a different file, with messages of at least four words.
+
+## ANSWER 1:
+
+Step 1: Create Project Folder
+
+```bash
+mkdir tiffin_planning
+cd tiffin_planning
+```
+
+Step 2: Add Five Previous Session Files
+
+Add your five files from Sessions 1 to 4. If any session file is missing, create a placeholder file with the correct filename.
+
+Step 3: Create README.md
+
+```bash
+echo "# TiffinTrail - Tiffin Booking App" > README.md
+```
+
+Step 4: Initialize Git
+
+```bash
+git init
+```
+
+Step 5: Configure Git Username and Email
+
+```bash
+git config --global user.name "Your Name"
+git config --global user.email "your-email@example.com"
+```
+
+Step 6: Make Five Separate Commits
+
+Example commands (replace filenames with your actual five files):
+
+```bash
+git add file1.txt
+git commit -m "Add initial project planning file"
+
+git add file2.txt
+git commit -m "Add tiffin menu details file"
+
+git add file3.txt
+git commit -m "Add customer booking requirements"
+
+git add file4.txt
+git commit -m "Add software development lifecycle diagram"
+
+git add file5.txt
+git commit -m "Add project team planning details"
+```
+
+Step 7: Check Commit History
+
+```bash
+git log --oneline
+```
+
+==================================================
+
+## QUESTION 2:
+Push 'tiffin_planning' to a new public GitHub repository named 'tiffin-planning'.
+
+## ANSWER 2:
+
+Step 1: Open GitHub
+
+Visit: https://github.com
+
+Step 2: Create a New Repository
+
+- Repository Name: tiffin-planning
+- Visibility: Public
+- Do not initialize with README.
+
+Step 3: Connect Local Repository
+
+```bash
+git remote add origin https://github.com/YOUR_USERNAME/tiffin-planning.git
+```
+
+Step 4: Rename Branch to Main
+
+```bash
+git branch -M main
+```
+
+Step 5: Push Project to GitHub
+
+```bash
+git push -u origin main
+```
+
+Step 6: Verify
+
+Open your GitHub repository and check that your project files are uploaded.
+
+Note: Sign in through the browser authentication window if GitHub requests authentication.
+
+==================================================
+
+## QUESTION 3:
+Fork a public GitHub repository of your choice, then add a new file named 'my_fork_notes.txt' with three lines explaining why you chose that repository. Commit it with the message 'Add my fork notes'.
+
+## ANSWER 3:
+
+Step 1: Open GitHub
+
+Visit: https://github.com
+
+Step 2: Select a Public Repository
+
+Example Repository:
+https://github.com/octocat/Hello-World
+
+Step 3: Fork Repository
+
+- Open the repository.
+- Click the Fork button.
+- Create your own fork.
+
+Step 4: Create New File
+
+Open your fork and click Add file → Create new file.
+
+Filename: my_fork_notes.txt
+
+Step 5: Add Three Lines
+
+I selected this repository to learn GitHub collaboration.
+
+It helps me understand repository structure and version control.
+
+I want to improve my Git and open-source development skills.
+
+Step 6: Commit Changes
+
+Commit Message:
+
+Add my fork notes
+
+Click Commit changes.
+
+Note: Do not create a Pull Request to the original repository.
+
+==================================================
+
+## QUESTION 4:
+Finish the project by creating a branch named 'add-lunch-menu', adding 'lunch_menu.txt' with five tiffin items and prices, pushing the branch, opening a Pull Request, merging it on GitHub, and pulling the changes into local main.
+
+## ANSWER 4:
+
+Step 1: Open Terminal in Project Folder
+
+```bash
+cd tiffin_planning
+```
+
+Step 2: Switch to Main Branch
+
+```bash
+git checkout main
+git pull origin main
+```
+
+Step 3: Create New Branch
+
+```bash
+git checkout -b add-lunch-menu
+```
+
+Step 4: Create lunch_menu.txt
+
+Add the following five tiffin items:
+
+1. Gujarati Thali – ₹80
+2. Punjabi Thali – ₹120
+3. Veg Pulao – ₹90
+4. Dal Rice – ₹70
+5. Chapati Sabji – ₹60
+
+Step 5: Add and Commit New File
+
+```bash
+git add lunch_menu.txt
+git commit -m "Add five lunch menu items"
+```
+
+Step 6: Push New Branch
+
+```bash
+git push -u origin add-lunch-menu
+```
+
+Step 7: Create Pull Request
+
+- Open your GitHub repository.
+- Select Compare & Pull Request.
+- Base Branch: main
+- Compare Branch: add-lunch-menu
+- Click Create Pull Request.
+
+Step 8: Merge Pull Request
+
+- Click Merge Pull Request.
+- Confirm Merge.
+
+Step 9: Switch Back to Main
+
+```bash
+git checkout main
+```
+
+Step 10: Pull Latest Changes
+
+```bash
+git pull origin main
+```
+
+Step 11: Verify File
+
+Check that lunch_menu.txt is available in your local tiffin_planning folder.
+
+==================================================
+
+## FINAL SUBMISSION
+
+1. GitHub Repository: https://github.com/YOUR_USERNAME/tiffin-planning
+
+2. Five previous session files.
+
+3. README.md
+
+4. Five separate Git commits.
+
+5. Forked repository with my_fork_notes.txt.
+
+6. add-lunch-menu branch and merged Pull Request.
+
+7. lunch_menu.txt available in local main branch.
+

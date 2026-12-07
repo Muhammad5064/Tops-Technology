@@ -1,0 +1,146 @@
+
+
+Ans : 1. DNS LOOKUPS
+--------------
+
+Domain: cloudflare.com
+Command: nslookup cloudflare.com
+Sample lookup output:
+Server:  1.1.1.1
+Address: 1.1.1.1 IPv4
+
+Non-authoritative answer:
+Name:    cloudflare.com
+Address: 104.17.210.9 IPv4
+
+Domain: www.wikipedia.org
+Command: nslookup www.wikipedia.org
+Sample lookup output:
+Server:  1.1.1.1
+Address: 1.1.1.1 IPv4
+
+Non-authoritative answer:
+Name:    www.wikipedia.org
+Address: 208.80.154.224 IPv4
+Address: 2620:0:861:ed1a::1 IPv6
+
+Domain: www.python.org
+Command: nslookup www.python.org
+Sample lookup output:
+Server:  1.1.1.1
+Address: 1.1.1.1 IPv4
+
+Non-authoritative answer:
+Name:    www.python.org
+Address: 151.101.192.223 IPv4
+Address: 151.101.0.223 IPv4
+Address: 151.101.64.223 IPv4
+Address: 151.101.128.223 IPv4
+Address: 2a04:4e42:600::223 IPv6
+Address: 2a04:4e42:400::223 IPv6
+Address: 2a04:4e42:200::223 IPv6
+Address: 2a04:4e42::223 IPv6
+
+Domain: www.nic.in
+Command: nslookup www.nic.in
+Sample lookup output:
+Server:  1.1.1.1
+Address: 1.1.1.1 IPv4
+
+Non-authoritative answer:
+Name:    www.nic.in
+Address: 92.123.102.145 IPv4
+Address: 92.123.102.130 IPv4
+Address: 2600:1408:c400:9::17cd:6991 IPv6
+Address: 2600:1408:c400:9::17cd:69b7 IPv6
+
+Domain: www.iana.org
+Command: nslookup www.iana.org
+Sample lookup output:
+Server:  1.1.1.1
+Address: 1.1.1.1 IPv4
+
+Non-authoritative answer:
+Name:    www.iana.org
+Address: 208.77.188.193 IPv4
+Address: 2620:0:2d0:1::193 IPv6
+
+
+Ans : 2. DNS HIERARCHY
+----------------
+
+cloudflare.com:
+.
+.com
+cloudflare.com
+
+www.wikipedia.org:
+.
+.org
+wikipedia.org
+www.wikipedia.org
+
+www.python.org:
+.
+.org
+python.org
+www.python.org
+
+www.nic.in:
+.
+.in
+nic.in
+www.nic.in
+
+www.iana.org:
+.
+.org
+iana.org
+www.iana.org
+
+
+Ans : 3. HTTPS NETWORK REQUESTS
+-------------------------
+
+Website used for the request examples: https://httpbin.org
+The rows below describe the three GET endpoints and their expected HTTP results.
+They are endpoint examples, not a browser DevTools capture from this computer.
+To capture them in Chrome: press F12, open Network, reload, and inspect each row.
+The /status/404 endpoint deliberately returns HTTP 404.
+
++----------------------+--------+--------+----------------+
+| Name                 | Method | Status | Type           |
++----------------------+--------+--------+----------------+
+| /get                 | GET    | 200    | application/json |
+| /status/404          | GET    | 404    | text/plain     |
+| /headers             | GET    | 200    | application/json |
++----------------------+--------+--------+----------------+
+
+
+Ans : 4. TIFFIN NETWORK MAP
+--------------------
+
++------------------------------------------+----------+-------------+
+| Activity                                 | Protocol | Status code |
++------------------------------------------+----------+-------------+
+| Open menu page                           | HTTPS    | 200         |
+| Open a deleted meal page                 | HTTPS    | 404         |
+| Place an order while the server crashes | HTTPS    | 500         |
+| Send the confirmation email              | SMTP     | none        |
+| Upload meal photos                       | FTP      | none        |
++------------------------------------------+----------+-------------+
+
+Status code check:
+200 appears exactly once.
+404 appears exactly once.
+500 appears exactly once.
+The remaining two rows correctly use "none" because SMTP and FTP do not use HTTP
+status codes in this simplified network map.
+
+
+DNS reference pages used to check the address records:
+- https://www.cloudflare.com/en-in/learning/dns/dns-records/dns-a-record/
+- https://www.ipaddress.com/website/www.wikipedia.org
+- https://who.is/dns/python.org
+- https://www.intodns.com/nic.in
+- https://www.iana.org/about/presentations/vegoda-dakar-ipv6-081013.pdf

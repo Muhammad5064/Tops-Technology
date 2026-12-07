@@ -1,0 +1,215 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" modified="2026-12-02T06:30:00.000Z" agent="ChatGPT" version="24.7.17" type="device" pages="4">
+  <diagram id="kanban" name="Kanban Board">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t1" value="TiffinEase — User Story Kanban" style="text;html=1;align=left;verticalAlign=middle;fontSize=26;fontStyle=1;fontColor=#17324D;" parent="1" vertex="1">
+          <mxGeometry x="40" y="20" width="900" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="t2" value="Eight distinct user stories • Current workflow status" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;fontColor=#526579;" parent="1" vertex="1">
+          <mxGeometry x="42" y="65" width="800" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="todo" value="To Do" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF2FF;strokeColor=#6C8EBF;strokeWidth=2;verticalAlign=top;spacingTop=12;fontStyle=1;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="40" y="100" width="480" height="760" as="geometry" />
+        </mxCell>
+        <mxCell id="prog" value="In Progress" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF4DE;strokeColor=#D6A64F;strokeWidth=2;verticalAlign=top;spacingTop=12;fontStyle=1;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="560" y="100" width="480" height="760" as="geometry" />
+        </mxCell>
+        <mxCell id="done" value="Done" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E5F4E8;strokeColor=#6AA875;strokeWidth=2;verticalAlign=top;spacingTop=12;fontStyle=1;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="1080" y="100" width="480" height="760" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" value="&lt;b&gt;US-01&lt;/b&gt;&lt;br&gt;As a customer, I want to browse the weekly tiffin menu so that I can choose meals before ordering." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7C9CC2;fontSize=12;align=left;verticalAlign=middle;spacing=8;shadow=1;" parent="1" vertex="1">
+          <mxGeometry x="60" y="155" width="440" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" value="&lt;b&gt;US-02&lt;/b&gt;&lt;br&gt;As a customer, I want to filter meals by vegetarian or Jain options so that I can find food that fits my preferences." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7C9CC2;fontSize=12;align=left;verticalAlign=middle;spacing=8;shadow=1;" parent="1" vertex="1">
+          <mxGeometry x="60" y="290" width="440" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" value="&lt;b&gt;US-03&lt;/b&gt;&lt;br&gt;As a customer, I want to schedule a delivery time slot so that my tiffin arrives when I am available." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7C9CC2;fontSize=12;align=left;verticalAlign=middle;spacing=8;shadow=1;" parent="1" vertex="1">
+          <mxGeometry x="60" y="425" width="440" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" value="&lt;b&gt;US-04&lt;/b&gt;&lt;br&gt;As a customer, I want to save multiple delivery addresses so that I can send meals to home or work." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7C9CC2;fontSize=12;align=left;verticalAlign=middle;spacing=8;shadow=1;" parent="1" vertex="1">
+          <mxGeometry x="60" y="560" width="440" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="s5" value="&lt;b&gt;US-05&lt;/b&gt;&lt;br&gt;As a customer, I want to rate a delivered meal so that I can share feedback with the kitchen." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7C9CC2;fontSize=12;align=left;verticalAlign=middle;spacing=8;shadow=1;" parent="1" vertex="1">
+          <mxGeometry x="60" y="695" width="440" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="s6" value="&lt;b&gt;US-06&lt;/b&gt;&lt;br&gt;As a customer, I want to pay using UPI so that I can complete checkout quickly." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D6A64F;fontSize=12;align=left;verticalAlign=middle;spacing=8;shadow=1;" parent="1" vertex="1">
+          <mxGeometry x="580" y="155" width="440" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="s7" value="&lt;b&gt;US-07&lt;/b&gt;&lt;br&gt;As a kitchen manager, I want to pause a sold-out meal so that customers cannot order unavailable food." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D6A64F;fontSize=12;align=left;verticalAlign=middle;spacing=8;shadow=1;" parent="1" vertex="1">
+          <mxGeometry x="580" y="290" width="440" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="s8" value="&lt;b&gt;US-08&lt;/b&gt;&lt;br&gt;As a delivery partner, I want to view my assigned delivery route so that I can deliver tiffins efficiently." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6AA875;fontSize=12;align=left;verticalAlign=middle;spacing=8;shadow=1;" parent="1" vertex="1">
+          <mxGeometry x="1100" y="155" width="440" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="foot" value="To Do: 5 stories&amp;nbsp;&amp;nbsp; • &amp;nbsp;&amp;nbsp;In Progress: 2 stories&amp;nbsp;&amp;nbsp; • &amp;nbsp;&amp;nbsp;Done: 1 story" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;fontStyle=1;fontColor=#526579;" parent="1" vertex="1">
+          <mxGeometry x="42" y="885" width="1000" height="28" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="sdlc" name="SDLC Map">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="h" value="SDLC Map — US-01: Browse Weekly Tiffin Menu" style="text;html=1;align=left;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#17324D;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="40" y="25" width="1200" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" value="Story: As a customer, I want to browse the weekly tiffin menu so that I can choose meals before ordering." style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontColor=#526579;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="42" y="75" width="1300" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="p0" value="&lt;b&gt;1. Requirement&lt;/b&gt;&lt;br&gt;&lt;br&gt;Interview 5 customers and list the menu details they need: meal name, ingredients, price and availability." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBFA;strokeColor=#607D8B;strokeWidth=2;fontSize=13;align=left;verticalAlign=middle;spacing=12;" parent="1" vertex="1">
+          <mxGeometry x="40" y="300" width="210" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" value="&lt;b&gt;2. Design&lt;/b&gt;&lt;br&gt;&lt;br&gt;Create a weekly menu screen wireframe with day tabs and a meal card layout." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E7E1F7;strokeColor=#607D8B;strokeWidth=2;fontSize=13;align=left;verticalAlign=middle;spacing=12;" parent="1" vertex="1">
+          <mxGeometry x="300" y="300" width="210" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" value="&lt;b&gt;3. Development&lt;/b&gt;&lt;br&gt;&lt;br&gt;Build the menu API and connect it to a responsive weekly menu page." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DDF2E5;strokeColor=#607D8B;strokeWidth=2;fontSize=13;align=left;verticalAlign=middle;spacing=12;" parent="1" vertex="1">
+          <mxGeometry x="560" y="300" width="210" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" value="&lt;b&gt;4. Testing&lt;/b&gt;&lt;br&gt;&lt;br&gt;Verify that each day shows the correct meals, prices and sold-out status on mobile and desktop." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF0D9;strokeColor=#607D8B;strokeWidth=2;fontSize=13;align=left;verticalAlign=middle;spacing=12;" parent="1" vertex="1">
+          <mxGeometry x="820" y="300" width="210" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" value="&lt;b&gt;5. Deployment&lt;/b&gt;&lt;br&gt;&lt;br&gt;Release the menu page and API to the production server behind the customer app navigation." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCE2E2;strokeColor=#607D8B;strokeWidth=2;fontSize=13;align=left;verticalAlign=middle;spacing=12;" parent="1" vertex="1">
+          <mxGeometry x="1080" y="300" width="210" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" value="&lt;b&gt;6. Maintenance&lt;/b&gt;&lt;br&gt;&lt;br&gt;Review menu-loading errors weekly and update the display when the kitchen changes a meal." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3EEF0;strokeColor=#607D8B;strokeWidth=2;fontSize=13;align=left;verticalAlign=middle;spacing=12;" parent="1" vertex="1">
+          <mxGeometry x="1340" y="300" width="210" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#526579;" parent="1" edge="1" source="p0" target="p1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#526579;" parent="1" edge="1" source="p1" target="p2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#526579;" parent="1" edge="1" source="p2" target="p3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#526579;" parent="1" edge="1" source="p3" target="p4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#526579;" parent="1" edge="1" source="p4" target="p5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="methods" name="Method Choice">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="h" value="Method Choice — Waterfall vs Agile" style="text;html=1;align=left;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#17324D;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="40" y="20" width="1200" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" value="The same eight TiffinEase stories are planned using two delivery approaches." style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontColor=#526579;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="42" y="65" width="1200" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wh" value="WATERFALL — one sequential path" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF2FF;strokeColor=#6C8EBF;fontSize=16;fontStyle=1;align=center;" parent="1" vertex="1">
+          <mxGeometry x="40" y="115" width="1500" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="w0" value="&lt;b&gt;Requirements&lt;/b&gt;&lt;br&gt;Gather and approve all 8 stories" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6C8EBF;fontSize=12;align=center;verticalAlign=middle;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="40" y="190" width="210" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="we0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#526579;strokeWidth=2;" parent="1" edge="1" source="w0" target="w1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="w1" value="&lt;b&gt;Design&lt;/b&gt;&lt;br&gt;Design menu, checkout and delivery flows" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6C8EBF;fontSize=12;align=center;verticalAlign=middle;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="295" y="190" width="210" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="we1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#526579;strokeWidth=2;" parent="1" edge="1" source="w1" target="w2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="w2" value="&lt;b&gt;Development&lt;/b&gt;&lt;br&gt;Build all eight features" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6C8EBF;fontSize=12;align=center;verticalAlign=middle;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="550" y="190" width="210" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="we2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#526579;strokeWidth=2;" parent="1" edge="1" source="w2" target="w3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="w3" value="&lt;b&gt;Testing&lt;/b&gt;&lt;br&gt;Test the complete app end-to-end" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6C8EBF;fontSize=12;align=center;verticalAlign=middle;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="805" y="190" width="210" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="we3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#526579;strokeWidth=2;" parent="1" edge="1" source="w3" target="w4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="w4" value="&lt;b&gt;Deployment&lt;/b&gt;&lt;br&gt;Release the full app version" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6C8EBF;fontSize=12;align=center;verticalAlign=middle;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="1060" y="190" width="210" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="we4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#526579;strokeWidth=2;" parent="1" edge="1" source="w4" target="w5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="w5" value="&lt;b&gt;Maintenance&lt;/b&gt;&lt;br&gt;Fix defects and improve features" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6C8EBF;fontSize=12;align=center;verticalAlign=middle;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="1315" y="190" width="210" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="ah" value="AGILE — three one-week sprints" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E5F4E8;strokeColor=#6AA875;fontSize=16;fontStyle=1;align=center;" parent="1" vertex="1">
+          <mxGeometry x="40" y="355" width="1500" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="sp0" value="&lt;b&gt;Sprint 1 • Week 1&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E5F4E8;strokeColor=#6AA875;strokeWidth=2;fontSize=15;align=center;verticalAlign=top;spacingTop=12;" parent="1" vertex="1">
+          <mxGeometry x="40" y="430" width="460" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="ag0" value="&lt;b&gt;US-01&lt;/b&gt;&lt;br&gt;As a customer, I want to browse the weekly tiffin menu so that I can choose meals before ordering." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6AA875;fontSize=11;align=left;verticalAlign=middle;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="60" y="490" width="420" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="ag1" value="&lt;b&gt;US-02&lt;/b&gt;&lt;br&gt;As a customer, I want to filter meals by vegetarian or Jain options so that I can find food that fits my preferences." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6AA875;fontSize=11;align=left;verticalAlign=middle;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="60" y="602" width="420" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="ag2" value="&lt;b&gt;US-03&lt;/b&gt;&lt;br&gt;As a customer, I want to schedule a delivery time slot so that my tiffin arrives when I am available." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6AA875;fontSize=11;align=left;verticalAlign=middle;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="60" y="714" width="420" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="sp1" value="&lt;b&gt;Sprint 2 • Week 2&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E5F4E8;strokeColor=#6AA875;strokeWidth=2;fontSize=15;align=center;verticalAlign=top;spacingTop=12;" parent="1" vertex="1">
+          <mxGeometry x="550" y="430" width="460" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="ag3" value="&lt;b&gt;US-04&lt;/b&gt;&lt;br&gt;As a customer, I want to save multiple delivery addresses so that I can send meals to home or work." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6AA875;fontSize=11;align=left;verticalAlign=middle;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="570" y="490" width="420" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="ag4" value="&lt;b&gt;US-05&lt;/b&gt;&lt;br&gt;As a customer, I want to rate a delivered meal so that I can share feedback with the kitchen." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6AA875;fontSize=11;align=left;verticalAlign=middle;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="570" y="602" width="420" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="ag5" value="&lt;b&gt;US-06&lt;/b&gt;&lt;br&gt;As a customer, I want to pay using UPI so that I can complete checkout quickly." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6AA875;fontSize=11;align=left;verticalAlign=middle;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="570" y="714" width="420" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="sp2" value="&lt;b&gt;Sprint 3 • Week 3&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E5F4E8;strokeColor=#6AA875;strokeWidth=2;fontSize=15;align=center;verticalAlign=top;spacingTop=12;" parent="1" vertex="1">
+          <mxGeometry x="1060" y="430" width="460" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="ag6" value="&lt;b&gt;US-07&lt;/b&gt;&lt;br&gt;As a kitchen manager, I want to pause a sold-out meal so that customers cannot order unavailable food." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6AA875;fontSize=11;align=left;verticalAlign=middle;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="1080" y="490" width="420" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="ag7" value="&lt;b&gt;US-08&lt;/b&gt;&lt;br&gt;As a delivery partner, I want to view my assigned delivery route so that I can deliver tiffins efficiently." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#6AA875;fontSize=11;align=left;verticalAlign=middle;spacing=8;" parent="1" vertex="1">
+          <mxGeometry x="1080" y="602" width="420" height="92" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="scrum" name="Scrum Team">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="h" value="Scrum Team — Sprint 1" style="text;html=1;align=left;verticalAlign=middle;fontSize=26;fontStyle=1;fontColor=#17324D;" parent="1" vertex="1">
+          <mxGeometry x="40" y="25" width="1200" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" value="Fictional team members and one distinct sprint decision made by each person." style="text;html=1;align=left;verticalAlign=middle;fontSize=13;fontColor=#526579;" parent="1" vertex="1">
+          <mxGeometry x="42" y="75" width="1200" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="team0" value="&lt;b&gt;Product Owner&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:18px'&gt;&lt;b&gt;Aarav Mehta&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Sprint decision&lt;/b&gt;&lt;br&gt;Chooses US-01, US-02 and US-03 as the Sprint 1 priority because menu discovery comes first." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBFA;strokeColor=#607D8B;strokeWidth=2;fontSize=14;align=left;verticalAlign=middle;spacing=18;shadow=1;" parent="1" vertex="1">
+          <mxGeometry x="55" y="160" width="680" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="team1" value="&lt;b&gt;Scrum Master&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:18px'&gt;&lt;b&gt;Mira Shah&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Sprint decision&lt;/b&gt;&lt;br&gt;Decides to hold a 10-minute daily stand-up at 9:30 AM to surface blockers early." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E7E1F7;strokeColor=#607D8B;strokeWidth=2;fontSize=14;align=left;verticalAlign=middle;spacing=18;shadow=1;" parent="1" vertex="1">
+          <mxGeometry x="805" y="160" width="680" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="team2" value="&lt;b&gt;Developer 1&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:18px'&gt;&lt;b&gt;Kabir Rao&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Sprint decision&lt;/b&gt;&lt;br&gt;Decides to implement the weekly menu API using a read-only endpoint for Sprint 1." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DDF2E5;strokeColor=#607D8B;strokeWidth=2;fontSize=14;align=left;verticalAlign=middle;spacing=18;shadow=1;" parent="1" vertex="1">
+          <mxGeometry x="55" y="460" width="680" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="team3" value="&lt;b&gt;Developer 2&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:18px'&gt;&lt;b&gt;Nisha Patel&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Sprint decision&lt;/b&gt;&lt;br&gt;Decides to build the responsive menu screen with day tabs and accessible meal cards." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF0D9;strokeColor=#607D8B;strokeWidth=2;fontSize=14;align=left;verticalAlign=middle;spacing=18;shadow=1;" parent="1" vertex="1">
+          <mxGeometry x="805" y="460" width="680" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="teamnote" value="Sprint 1 scope: US-01 Browse weekly menu • US-02 Filter dietary options • US-03 Schedule delivery time slot" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;fontStyle=1;fontColor=#526579;" parent="1" vertex="1">
+          <mxGeometry x="55" y="790" width="1400" height="45" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
