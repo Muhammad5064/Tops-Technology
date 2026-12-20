@@ -1,0 +1,62 @@
+MOBILE RECHARGE PLAN SELECTION
+================================
+
+PART 1: RECHARGE PLAN SELECTION ALGORITHM
+-----------------------------------------
+
+Mobile Recharge Plan Selection Algorithm
+
+Invented recharge plans:
+Plan A: ₹149, validity 28 days, data 1 GB/day
+Plan B: ₹249, validity 28 days, data 2 GB/day
+Plan C: ₹399, validity 56 days, data 3 GB/day
+
+1. Start the recharge plan selection process.
+2. Input the user's daily data need in GB.
+3. Input the number of days for which recharge is needed.
+4. IF the daily data need or days needed is not positive, display "Invalid input" and go to Step 12; ELSE continue.
+5. Check whether Plan A provides enough daily data and validity.
+6. IF Plan A fits, display Plan A as the cheapest suitable plan and go to Step 12; ELSE check Plan B.
+7. IF Plan B provides enough daily data and validity, display Plan B as the cheapest suitable plan and go to Step 12; ELSE check Plan C.
+8. IF Plan C provides enough daily data and validity, display Plan C as the cheapest suitable plan; ELSE continue.
+9. IF no plan fits, display "No suitable plan available"; ELSE keep the selected plan displayed.
+10. Display the selected plan's price, validity, and daily data allowance when a plan is selected.
+11. Confirm that the displayed result is the final recommendation.
+12. End the process.
+
+
+PART 2: RECHARGE PLAN FLOWCHART TRACE
+-------------------------------------
+
+Recharge Plan Flowchart Trace
+
+Plans used:
+Plan A — ₹149, 28 days, 1 GB/day
+Plan B — ₹249, 28 days, 2 GB/day
+Plan C — ₹399, 56 days, 3 GB/day
+
+Input 1: 1.5 GB per day for 28 days
+1. Start
+2. Input daily data need and days needed
+3. Check Plan A
+4. Plan A fits?
+5. Check Plan B
+6. Plan B fits?
+7. Display selected plan
+8. End
+
+Result: Plan B (₹249, 28 days, 2 GB/day)
+
+Input 2: 10 GB per day for 28 days
+1. Start
+2. Input daily data need and days needed
+3. Check Plan A
+4. Plan A fits?
+5. Check Plan B
+6. Plan B fits?
+7. Check Plan C
+8. Plan C fits?
+9. Display no suitable plan
+10. End
+
+Result: No plan fits the requested 10 GB/day for 28 days.
