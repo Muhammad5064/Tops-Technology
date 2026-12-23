@@ -1,0 +1,6 @@
+.turf { background: #14532d; }
+.hero { padding: 4rem 0; color: #fff; background: repeating-linear-gradient(90deg, #166534 0 60px, #15803d 60px 120px); }
+.hero h1 { font-weight: 800; }
+h2 { color: #14532d; margin-bottom: 1rem; }
+.card { border-top: 5px solid #14532d; }
+.price { font-size: 2rem; font-weight: 700; }
