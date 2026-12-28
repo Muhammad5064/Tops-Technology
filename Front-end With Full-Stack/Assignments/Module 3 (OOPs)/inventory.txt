@@ -1,0 +1,3 @@
+Cricket Bat 1750 15
+Cricket Ball 60 15
+Cricket Pads 15 10
